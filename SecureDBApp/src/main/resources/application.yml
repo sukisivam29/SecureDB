@@ -1,0 +1,25 @@
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  application:
+    name: firebase-file-upload
+
+server:
+  port: 8080
+
+firebase:
+  storage-bucket: filedb-9d909.appspot.com
+
+file:
+  upload-dir: uploads/
+
+app:
+  encryption:
+    # Master key for Layer 2 encryption - Change this in production!
+    master-key: "UE7lKNLsxkseEjnlAzAt5m97RHO4PQDeUcsW5MiGfqs="
+    
+    # Salt for user-specific key generation - Change this in production!
+    user-key-salt: "Pj+kd//WLydUspgRoisTxUdaCy7Tni3BMdElShZOKQE="
+    
